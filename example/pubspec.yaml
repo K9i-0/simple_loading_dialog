@@ -18,8 +18,8 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   marionette_flutter: ^0.7.0
-  patrol: 4.11.0
-  patrol_cli: 4.9.0
+  patrol: 4.12.0
+  patrol_cli: 4.10.0
   patrol_mcp: 0.2.2
 
 flutter:
