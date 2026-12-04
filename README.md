@@ -1,5 +1,8 @@
 # simple_loading_dialog
 
+> [!WARNING]
+> This package is discontinued and the repository is archived. It is small enough to write yourself: copy the source from `lib/` into your app (MIT licensed) or have an AI coding tool write an equivalent. Published versions remain available on pub.dev, but there will be no further updates.
+
 A simple full-screen loading dialog for Flutter.
 
 ## Features
